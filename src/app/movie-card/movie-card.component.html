@@ -1,0 +1,28 @@
+
+<div class="card my-4">
+    <figure class="movieCard">
+        <img [src]="movie.image" 
+        [alt]="movie.title"
+        [title]="movie.title">
+        <figcaption>
+            <div class="titleInfo">
+                <div class="row">
+                    <div class="col-10">
+                        <h2>{{movie.title}}</h2>
+                    </div>
+                    <div class="col-2">
+                        <h3>
+                         <span class="badge badge-* badge-success">
+                            {{movie.rating}}
+                        </span>
+                        </h3>
+                    </div>
+                </div>
+            </div>
+            <div class="overview">
+                <h5>{{movie.title}}</h5>
+                <p>{{movie.overview}}</p>
+            </div>
+        </figcaption>
+    </figure>
+</div>

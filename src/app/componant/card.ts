@@ -1,0 +1,9 @@
+
+
+export var famousAuthors = [
+  {id:123 ,title: "William Shakespeare", content: "Often called the Bard of Avon, William Shakespeare wrote plays, sonnets, and poems that have shaped literature for centuries. His works explore themes of love, power, jealousy, and ambition. Plays like Hamlet and Romeo and Juliet remain timeless cultural touchstones. His influence on language and storytelling is immeasurable."},
+  {id:124 ,title: "Jane Austen", content: "Jane Austen is celebrated for her keen observations of social manners and relationships in the 18th century. Novels like Pride and Prejudice combine romance, wit, and commentary on class. She crafted characters that feel real and relatable even today. Austen’s work continues to inspire modern adaptations."},
+  {id:125 ,title: "Mark Twain", content: "Mark Twain, born Samuel Clemens, captured American life along the Mississippi River in classics like The Adventures of Tom Sawyer. His humor, social criticism, and vivid storytelling made him one of America’s greatest authors. Twain's sharp wit still resonates with readers worldwide."},
+  {id:126 ,title: "Agatha Christie", content: "Agatha Christie, the 'Queen of Mystery', authored dozens of detective novels and short stories. Her characters Hercule Poirot and Miss Marple are iconic figures in crime fiction. Christie’s complex plots and clever twists kept readers guessing until the last page."},
+  {id:127 ,title: "Gabriel García Márquez", content: "Colombian novelist Gabriel García Márquez brought magical realism to the forefront with works like One Hundred Years of Solitude. He weaves political and cultural history into deeply human stories. Márquez’s lush prose and imaginative worlds have earned him global acclaim."}
+];

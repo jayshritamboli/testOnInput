@@ -1,0 +1,66 @@
+
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="card mb-4">
+        <div [ngClass]="{
+            notAvailable : !getMobileData.isAvailable
+        }" 
+         class="card-body">
+          <div class="row">
+            <div class="col-md-3">
+              <div class="img-container">
+                <img
+                  [src]="getMobileData.image"
+                  [alt]="getMobileData.name"
+                />
+              </div>
+              <div class="d-flex justify-content-between mt-2">
+                <button class="addToCart" mat-raised-button color="">Add TO Cart</button>
+                <button class="buyNow" mat-raised-button color="primary">Buy Now</button>
+              </div>
+            </div>
+            <div class="col-md-7">
+                <h2>
+                    {{getMobileData.name}}
+                    <small class="badge"
+                    [ngClass]="{
+                        'badge-success' : getMobileData.rating >=4 ,
+                        'badge-warning' : getMobileData.rating >= 3 && getMobileData.rating < 4,
+                        'badge-danger' : getMobileData.rating < 3
+                    }"
+                    >{{getMobileData.rating}}</small>
+                </h2>
+                <h5 class="text-muted">Features</h5>
+                <ul class="list-group list-group-flush">
+                    <li *ngFor="let feature of getMobileData.features" class="list-group-item">
+                        {{feature}}
+                    </li>
+                </ul>
+            </div>
+       
+            <div class="col-md-2">
+                <h4 class="font-weight-bold">
+                    {{(getMobileData.price - getMobileData.price * .15 )| currency : 'INR'}}
+                    <br>
+                    <small>
+                        <del class="text-muted">
+                            {{getMobileData.price | currency : 'INR'}}
+                        </del>
+                        <strong class="text-success">15% off</strong>
+                    </small>
+                </h4>
+                <strong class="text-danger" *ngIf="getMobileData.noOfItems < 10">
+                    Only {{getMobileData.noOfItems}} Left !!!
+                </strong>
+            </div>
+          </div>
+        </div>
+
+        <p *ngIf="!getMobileData.isAvailable" class="isAvailable">
+            Product is Unavailable !!!
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
